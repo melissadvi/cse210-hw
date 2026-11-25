@@ -3,7 +3,7 @@ using System.Threading;
 
 public class BreathingActivity : Activity
 {
-    private const int _blocksPerSecond = 5;
+    private const int _blocksPerSecond = 1;
     public BreathingActivity() : base(
         "Breathing",
         "This activity will help you relax by walking you through breathing in and out slowly. Clear your mind and focus on your breathing.")
@@ -18,12 +18,10 @@ public class BreathingActivity : Activity
         {
             Console.WriteLine();
             Console.Write("Breath in...");
-            ShowCountDown(4);
             GrowBar(4);
 
             Console.WriteLine();
             Console.Write("Now breathe out...");
-            ShowCountDown(6);
             ShrinkBar(6);
 
             Console.WriteLine();

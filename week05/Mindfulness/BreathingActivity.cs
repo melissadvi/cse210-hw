@@ -17,7 +17,7 @@ public class BreathingActivity : Activity
         while (DateTime.Now < finalTime)
         {
             Console.WriteLine();
-            Console.Write("Breath in...");
+            Console.Write("Breathe in...");
             GrowBar(4);
 
             Console.WriteLine();

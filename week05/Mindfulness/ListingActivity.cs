@@ -34,8 +34,8 @@ public class ListingActivity : Activity
 
         List<string> items = new List<string>();
 
-        DateTime horaFinal = DateTime.Now.AddSeconds(_duration);
-        while (DateTime.Now < horaFinal)
+        DateTime finalTime = DateTime.Now.AddSeconds(_duration);
+        while (DateTime.Now < finalTime)
         {
             Console.Write("> ");
             string item = Console.ReadLine();
@@ -46,7 +46,7 @@ public class ListingActivity : Activity
         }
 
         Console.WriteLine();
-        Console.WriteLine($"You listed {items.Count} items!");
+        Console.WriteLine($"You listed {items.Count} item(s)!");
 
         DisplayEndingMessage();
     }

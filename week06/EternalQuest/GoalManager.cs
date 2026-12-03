@@ -35,7 +35,7 @@ public class GoalManager
         }
     }
 
-        public void DisplayPlayerInfo()
+    public void DisplayPlayerInfo()
     {
         int level = _score / 500 + 1;
         string title = "Beginner";
@@ -97,12 +97,14 @@ public class GoalManager
         else
         {
             int target = ReadNumber("How many times to complete it? ");
+            while (target < 1)
+            {
+                target = ReadNumber("Please enter a number greater than 0: ");
+            }
             int bonus = ReadNumber("Bonus points: ");
             _goals.Add(new Checklist(name, description, points, target, bonus));
         }
-
         Console.WriteLine($"Goal '{name}' created successfully!");
-    
     }
 
     public void RecordEvent()
@@ -126,7 +128,7 @@ public class GoalManager
 
     public void SaveGoals(string filename)
     {
-         try
+        try
         {
             using (var writer = new StreamWriter(filename))
             {

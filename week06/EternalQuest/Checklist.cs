@@ -39,7 +39,7 @@ public class Checklist : Goal
 
     public override string GetDetailsString()
     {
-        return $"{base.GetDetailsString()} -- Completed {_amountCompleted}/{_target}";
+        return $"{base.GetDetailsString()} -- Completed {_amountCompleted}/{_target} times";
     }
 
     public override string GetStringRepresentation()

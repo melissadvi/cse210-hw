@@ -10,8 +10,5 @@ public class Rectangle : Shape
         _width = width;
     }
 
-    public override double GetArea()
-    {
-        return _length * _width;
-    }
+    public override double GetArea() => _length * _width;
 }

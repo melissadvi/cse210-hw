@@ -8,8 +8,5 @@ public class Circle : Shape
         _radius = radius;
     }
 
-    public override double GetArea()
-    {
-        return _radius * _radius *Math.PI;
-    }
+    public override double GetArea() => _radius * _radius * Math.PI;
 }

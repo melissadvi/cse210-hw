@@ -1,0 +1,2 @@
+650
+Checklist|go to the temple|perfomance any of ordinances in the temple|50|3|500|3
